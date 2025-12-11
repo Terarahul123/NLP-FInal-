@@ -1,0 +1,7 @@
+transformers
+datasets
+torch
+seqeval
+accelerate
+fugashi
+unidic-lite
